@@ -1,0 +1,231 @@
+/* ============================================
+   ADMIN QR CODE GENERATOR — LUXURY CHRISTMAS THEME
+   ============================================ */
+
+:root {
+  --forest-green: #123b2a;
+  --dark-emerald: #0b2a20;
+  --deep-emerald: #071b14;
+  --champagne-gold: #d6b675;
+  --champagne-light: #ecd6a4;
+  --warm-ivory: #f8f3e8;
+  --soft-white: #fffdf8;
+
+  --font-heading: "Cinzel", serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(
+    circle at top center,
+    var(--forest-green) 0%,
+    var(--dark-emerald) 60%,
+    var(--deep-emerald) 100%
+  );
+  color: var(--warm-ivory);
+  font-family: var(--font-body);
+  padding: 40px 20px 64px;
+}
+
+.admin-wrapper {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.admin-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.28em;
+  color: var(--champagne-gold);
+  margin-bottom: 10px;
+}
+
+.admin-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  color: var(--soft-white);
+  margin-bottom: 12px;
+}
+
+.admin-subtitle {
+  max-width: 580px;
+  margin: 0 auto 24px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: rgba(248, 243, 232, 0.8);
+}
+
+.url-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 680px;
+  margin: 0 auto 12px;
+}
+
+.url-input {
+  flex: 1 1 320px;
+  padding: 13px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 182, 117, 0.55);
+  background: rgba(7, 27, 20, 0.75);
+  color: var(--soft-white);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.url-input:focus {
+  border-color: var(--champagne-gold);
+  box-shadow: 0 0 16px rgba(214, 182, 117, 0.25);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  border: 1px solid var(--champagne-gold);
+  background: linear-gradient(135deg, var(--champagne-gold), #b9934c);
+  color: var(--deep-emerald);
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.btn-gold svg {
+  width: 17px;
+  height: 17px;
+}
+
+.helper-note {
+  font-size: 0.8rem;
+  color: rgba(248, 243, 232, 0.6);
+}
+
+.helper-note code {
+  color: var(--champagne-light);
+}
+
+/* Grid Kartu QR */
+.qr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.qr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 24px 18px;
+  border-radius: 16px;
+  background: rgba(18, 59, 42, 0.65);
+  border: 1px solid rgba(214, 182, 117, 0.45);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+.qr-card-name {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--soft-white);
+  margin-bottom: 4px;
+}
+
+.qr-card-id {
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  color: var(--champagne-gold);
+  margin-bottom: 16px;
+}
+
+.qr-box {
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-box img,
+.qr-box canvas {
+  display: block;
+}
+
+.qr-url-preview {
+  font-size: 0.72rem;
+  color: rgba(248, 243, 232, 0.65);
+  word-break: break-all;
+  margin-bottom: 14px;
+  min-height: 28px;
+}
+
+.qr-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.btn-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 182, 117, 0.5);
+  background: rgba(7, 27, 20, 0.6);
+  color: var(--champagne-light);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.btn-card:hover {
+  background: rgba(214, 182, 117, 0.18);
+  border-color: var(--champagne-gold);
+}
+
+.btn-card.primary {
+  background: rgba(214, 182, 117, 0.18);
+  border-color: var(--champagne-gold);
+  color: var(--soft-white);
+}
+
+.btn-card svg {
+  width: 14px;
+  height: 14px;
+}

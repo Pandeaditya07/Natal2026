@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A personal luxury Christmas greeting card made with love by Aditya & Angga."
+    />
+    <title>Christmas Greetings 2026</title>
+
+    <!-- Google Fonts: Cinzel, Montserrat, Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+  </head>
+  <body>
+    <!-- Ambient Background Canvas: Snowflakes & Golden Particles -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Confetti / Stars Canvas for Stage 4 Make a Wish -->
+    <canvas id="wish-canvas" aria-hidden="true"></canvas>
+
+    <!-- Warm Golden Light Burst Overlay (Stage 2 Transition) -->
+    <div id="light-burst" class="light-burst" aria-hidden="true"></div>
+
+    <!-- Top Christmas Lights Decoration -->
+    <div class="christmas-lights" aria-hidden="true">
+      <span class="bulb"></span><span class="bulb"></span
+      ><span class="bulb"></span> <span class="bulb"></span
+      ><span class="bulb"></span><span class="bulb"></span>
+      <span class="bulb"></span><span class="bulb"></span
+      ><span class="bulb"></span> <span class="bulb"></span
+      ><span class="bulb"></span><span class="bulb"></span>
+    </div>
+
+    <!-- Audio Element (Placeholder path: letakkan file mp3 di assets/music/) -->
+    <audio id="bg-music" loop autoplay preload="auto">
+      <source src="assets/music/christmas-bgm.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Floating Music Controls -->
+    <div class="music-controls" aria-label="Music controls">
+      <button
+        id="music-toggle"
+        class="icon-btn"
+        type="button"
+        aria-label="Play or pause music"
+        title="Play / Pause Music"
+      >
+        <i data-lucide="music"></i>
+      </button>
+      <button
+        id="mute-toggle"
+        class="icon-btn"
+        type="button"
+        aria-label="Mute or unmute music"
+        title="Mute / Unmute"
+      >
+        <i data-lucide="volume-2"></i>
+      </button>
+    </div>
+
+    <!-- Main Experience Wrapper -->
+    <main class="experience-container">
+      <!-- STAGE 1: PERSONAL LANDING PAGE -->
+      <section
+        id="stage-landing"
+        class="stage active"
+        aria-label="Landing page"
+      >
+        <div class="stage-content">
+          <div class="ornament-badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="48" height="48">
+              <path
+                d="M32 6L36.5 22.5L53 27L36.5 31.5L32 48L27.5 31.5L11 27L27.5 22.5Z"
+                fill="#D6B675"
+              />
+              <circle cx="32" cy="27" r="4" fill="#FFFDF8" opacity="0.85" />
+            </svg>
+          </div>
+          <p class="eyebrow">A LITTLE CHRISTMAS SURPRISE</p>
+          <h1 class="landing-title">
+            Made with love,<br />especially for you.
+          </h1>
+          <p class="landing-subtitle" id="landing-recipient-label">
+            A Special Gift Awaits
+          </p>
+
+          <button id="btn-open-gift" class="btn-luxury" type="button">
+            <span>OPEN YOUR CHRISTMAS GIFT</span>
+            <i data-lucide="gift"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- STAGE 2: GIFT OPENING ANIMATION -->
+      <section
+        id="stage-gift"
+        class="stage"
+        aria-label="Gift opening animation"
+      >
+        <div class="gift-scene">
+          <div id="gift-box" class="gift-box">
+            <div class="gift-lid">
+              <div class="gift-bow">
+                <span class="bow-loop left"></span>
+                <span class="bow-loop right"></span>
+                <span class="bow-center"></span>
+              </div>
+              <div class="ribbon-h"></div>
+            </div>
+            <div class="gift-body">
+              <div class="ribbon-v"></div>
+            </div>
+          </div>
+          <p class="gift-hint">Opening your gift...</p>
+        </div>
+      </section>
+
+      <!-- STAGE 3: PERSONAL CHRISTMAS GREETING + WISH FORM -->
+      <section
+        id="stage-greeting"
+        class="stage"
+        aria-label="Personal Christmas greeting"
+      >
+        <article class="greeting-card">
+          <div class="card-corner top-left" aria-hidden="true"></div>
+          <div class="card-corner top-right" aria-hidden="true"></div>
+          <div class="card-corner bottom-left" aria-hidden="true"></div>
+          <div class="card-corner bottom-right" aria-hidden="true"></div>
+
+          <!-- Inline SVG Christmas Wreath -->
+          <div class="wreath-icon" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="90" height="90">
+              <circle
+                cx="60"
+                cy="60"
+                r="38"
+                fill="none"
+                stroke="#123B2A"
+                stroke-width="14"
+              />
+              <circle
+                cx="60"
+                cy="60"
+                r="38"
+                fill="none"
+                stroke="#1e563f"
+                stroke-width="10"
+                stroke-dasharray="10 6"
+              />
+              <circle
+                cx="60"
+                cy="60"
+                r="44"
+                fill="none"
+                stroke="#D6B675"
+                stroke-width="1.5"
+                stroke-dasharray="4 6"
+              />
+              <!-- Berries -->
+              <circle cx="60" cy="22" r="4" fill="#641E2B" />
+              <circle cx="98" cy="60" r="4" fill="#641E2B" />
+              <circle cx="22" cy="60" r="4" fill="#641E2B" />
+              <circle cx="86" cy="34" r="3.5" fill="#D6B675" />
+              <circle cx="34" cy="34" r="3.5" fill="#D6B675" />
+              <circle cx="86" cy="86" r="3.5" fill="#D6B675" />
+              <circle cx="34" cy="86" r="3.5" fill="#D6B675" />
+              <!-- Burgundy Bow -->
+              <path d="M60 94 L46 86 Q44 96 56 98 Z" fill="#641E2B" />
+              <path d="M60 94 L74 86 Q76 96 64 98 Z" fill="#641E2B" />
+              <circle cx="60" cy="95" r="4" fill="#D6B675" />
+            </svg>
+          </div>
+
+          <p class="card-eyebrow">MERRY CHRISTMAS</p>
+          <h2 id="recipient-name" class="recipient-name">DEAR FRIEND</h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+
+          <p id="greeting-salutation" class="salutation">Dear Friend,</p>
+          <p id="greeting-message" class="greeting-message">
+            May this Christmas bring endless happiness, peace, and warmth to you
+            and your family. May every step you take be filled with blessings,
+            good health, happiness, and countless beautiful moments.
+          </p>
+
+          <div class="signature-block">
+            <p class="signature-lead">With Love,</p>
+            <p id="sender-name" class="signature-name">Aditya & Angga</p>
+          </div>
+
+          <button id="btn-make-wish" class="btn-luxury btn-wish" type="button">
+            <span>MAKE A WISH ✨</span>
+          </button>
+
+          <!-- Form Input Permohonan -->
+          <form id="wish-form" class="wish-form hidden">
+            <label for="wish-input" class="wish-label">
+              Write your Christmas wish for 2027
+            </label>
+            <input
+              type="text"
+              id="wish-input"
+              class="wish-input"
+              placeholder="Type your wish and press Enter..."
+              maxlength="160"
+              autocomplete="off"
+              required
+            />
+            <button type="submit" class="btn-outline-gold btn-submit-wish">
+              <i data-lucide="sparkles"></i>
+              <span>Seal My Wish</span>
+            </button>
+          </form>
+        </article>
+      </section>
+
+      <!-- STAGE 5: FINAL SCREEN -->
+      <section id="stage-final" class="stage" aria-label="Final screen">
+        <div class="stage-content final-content">
+          <div class="ornament-badge" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="56" height="56">
+              <path
+                d="M32 4L37 24L57 29L37 34L32 54L27 34L7 29L27 24Z"
+                fill="#D6B675"
+              />
+            </svg>
+          </div>
+          <h2 class="final-title">
+            MERRY CHRISTMAS<br />& HAPPY NEW YEAR 2027
+          </h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+
+          <!-- Kotak Penampil Permohonan User -->
+          <div id="final-wish-box" class="final-wish-box hidden">
+            <p class="final-wish-eyebrow">YOUR CHRISTMAS WISH</p>
+            <p id="final-wish-text" class="final-wish-text"></p>
+          </div>
+
+          <p class="final-subtitle">akan di bantu di aminkan oleh:</p>
+          <p class="signature-name final-signature">Aditya & Angga</p>
+
+          <button id="btn-replay" class="btn-outline-gold" type="button">
+            <i data-lucide="rotate-ccw"></i>
+            <span>Replay Experience</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/recipients.js" defer></script>
+    <script src="js/music.js" defer></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

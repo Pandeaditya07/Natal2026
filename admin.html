@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin — QR Code Generator | Christmas Greetings 2026</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/admin.css" />
+
+    <!-- QRCode.js & Lucide Icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="admin-wrapper">
+      <header class="admin-header">
+        <p class="eyebrow">CHRISTMAS GREETINGS 2026</p>
+        <h1 class="admin-title">QR Code Generator</h1>
+        <p class="admin-subtitle">
+          Masukkan link website (Vercel atau Live Server) untuk membuat 10 QR
+          Code personal siap cetak & kirim.
+        </p>
+
+        <div class="url-bar">
+          <input
+            type="url"
+            id="base-url-input"
+            class="url-input"
+            placeholder="https://christmas-greetings-2026.vercel.app/"
+          />
+          <button id="btn-generate" class="btn-gold" type="button">
+            <i data-lucide="qr-code"></i>
+            <span>Generate Semua</span>
+          </button>
+        </div>
+
+        <p class="helper-note">
+          Tips: Pastikan link berakhiran <code>/</code> atau
+          <code>/index.html</code> — sistem otomatis menambahkan
+          <code>?to=nama-penerima</code>.
+        </p>
+      </header>
+
+      <main id="qr-grid" class="qr-grid"></main>
+    </div>
+
+    <script src="js/recipients.js"></script>
+    <script src="js/qr-generator.js"></script>
+  </body>
+</html>
