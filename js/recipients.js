@@ -14,61 +14,61 @@ const recipients = {
   "ce-feli": {
     name: "Ce Feli",
     greeting:
-      "Thank you for always bringing warmth, kindness, and bright energy into our lives. May this Christmas fill your heart with peace, laughter, and beautiful memories, and may 2027 bring you endless blessings and success.",
+      "Merry Christmas, Ce Feli! ❤️ Semoga Natal tahun ini membawa banyak kebahagiaan, kedamaian, dan berkat dalam kehidupan Cece. Semoga Cece selalu diberikan kesehatan, kelancaran dalam pekerjaan, serta kesuksesan dalam setiap hal yang sedang diperjuangkan. Wishing you endless happiness, good health, and beautiful moments ahead. May all the good things you give to others come back to you in even greater ways. Enjoy this little gift, Ce! Merry Christmas! ❤️",
     sender: "Aditya & Angga",
   },
   "ce-ema": {
     name: "Ce Ema",
     greeting:
-      "Wishing you a Christmas wrapped in love, joy, and serene moments. Thank you for always being so thoughtful and supportive. May good health, happiness, and wonderful surprises follow you throughout the coming year.",
+      "Merry Christmas, Ce Ema! ❤️ Semoga Natal ini membawa kehangatan, sukacita, dan banyak hal indah dalam kehidupan Cema. May your days always be filled with inspiration, creativity, and happiness. Semoga setiap karya dan impian Cece terus berkembang menjadi sesuatu yang luar biasa. Keep creating beautiful things, just like you always do! Sending lots of love and warm wishes. ❤️",
     sender: "Aditya & Angga",
   },
   "ce-lia": {
     name: "Ce Lia",
     greeting:
-      "May the magic of Christmas light up your home and your heart. We are truly grateful for every laugh and memory we have shared with you. Wishing you abundant joy, good health, and a sparkling new year ahead.",
+      "Merry Christmas, Ce Lia! ❤️ Semoga Natal tahun ini membawa banyak kebahagiaan, kedamaian, dan berkat dalam setiap langkahmu. Wishing you endless success, happiness, and beautiful opportunities ahead. Tetap semangat dalam pekerjaan dan semua hal yang sedang Cece perjuangkan. May all your dreams come true, one step at a time. Enjoy this little gift! With love. ❤️",
     sender: "Aditya & Angga",
   },
   angel: {
     name: "Angel",
     greeting:
-      "May your Christmas be as bright, warm, and wonderful as you are. May this festive season bring you sweet moments, genuine laughter, and everything your heart hopes for in 2027.",
-    sender: "Aditya & Angga",
+      "Merry Christmas, Angel! 🎄❤️ Semoga Natal kali ini penuh dengan kebahagiaan, keceriaan, dan banyak hadiah seru! Tetap jadi Angel yang ceria, pintar, rajin belajar, dan jangan lupa selalu sayang keluarga. Semoga semua cita-cita dan keinginan Angel bisa tercapai. Jangan lupa tetap semangat sekolah dan bermain dengan teman-teman. Enjoy your Roblox voucher! Semoga makin seru mainnya, tapi jangan lupa belajar dan istirahat juga ya! WKWKWK. With love, Kak Adit & Kak Angga! ❤️",
+    sender: "Kak Aditya & Kak Angga",
   },
   opah: {
     name: "Opah",
     greeting:
-      "Sending our warmest love and deepest gratitude this Christmas. May you always be blessed with strong health, peaceful days, and endless joy surrounded by the people who love you most.",
+      "Merry Christmas, Opah! ❤️🎄 Semoga Natal tahun ini membawa kedamaian, sukacita, dan berkat yang melimpah untuk Opah. Kita selalu berharap semoga Opah diberikan kesehatan, kekuatan, dan kesembuhan dalam setiap proses yang sedang opah jalani. Semoga hari-hari ke depannya semakin baik, selalu dikelilingi orang orang yang menyayangi Opah, dan tidak pernah kehilangan semangat serta kebahagiaan. Semoga Tuhan selalu menjaga, memberkati, dan menyertai Opah setiap hari. We love you, Opah! ❤️",
     sender: "Aditya & Angga",
   },
   "koh-sam": {
     name: "Koh Sam",
     greeting:
-      "Wishing you a Merry Christmas filled with great joy, warmth, and well-deserved rest. May every endeavor you pursue be blessed with smooth paths, success, and happiness in the year ahead.",
+      "Merry Christmas, Koh Sam! 🎄 Semoga selalu diberikan kesehatan, kebahagiaan, dan kelancaran dalam segala urusan. Wishing you all the best and more success in the year ahead. Tetap semangat dan sukses selalu, Koh! Oh iya, yuk kapan-kapan mancing bareng yuk koh wkwkwk. Best wishes, Adit & Angga.",
     sender: "Aditya & Angga",
   },
   "koh-richie": {
     name: "Koh Richie",
     greeting:
-      "May this Christmas bring you peace, laughter, and wonderful moments with everyone dear to you. Wishing you great health, exciting new opportunities, and abundant blessings throughout 2027.",
+      "Merry Christmas, Koh Richie! 🎄 Semoga selalu diberikan kesehatan, kebahagiaan, dan kesuksesan dalam segala hal. Wishing you a wonderful Christmas and a great year ahead. Semoga semua urusan dan rencana ke depannya berjalan lancar. Ditunggu kedatangannya ke Bali ya, Koh! Wkwkwk. Best wishes, Adit & Angga.",
     sender: "Aditya & Angga",
   },
   "ce-iyosh": {
     name: "Ce Iyosh",
     greeting:
-      "Thank you for always bringing warmth and positivity wherever you go. May this Christmas surround you with love, comfort, and happiness, and may the new year bring even more reasons to smile.",
+      "Merry Christmas, Ce Iyosh! ❤️ Semoga Natal ini membawa banyak sukacita, berkat, dan kesempatan baru dalam kehidupan Ce Iyosh. May your passion continue to inspire others and may every dish you create bring happiness to many people. Keep doing what you love, keep growing, and never stop creating something amazing. Wishing you a wonderful Christmas and an even better year ahead! ❤️.",
     sender: "Aditya & Angga",
   },
   om: {
     name: "Om",
     greeting:
-      "Wishing you a peaceful and joyful Christmas filled with warmth and gratitude. Thank you for your kindness and guidance. May you always be blessed with good health, happiness, and prosperity.",
+      "Merry Christmas, Om! 🎄 Semoga Natal tahun ini membawa sukacita, kedamaian, dan kebahagiaan. Semoga Om selalu diberikan kesehatan, umur panjang, kelancaran rezeki, serta kesuksesan dalam segala hal. Wishing you good health, happiness, and endless blessings. Semoga Tuhan selalu menyertai dan memberkati setiap langkah Om. Merry Christmas & God bless! With love, Adit & Angga ❤️",
     sender: "Aditya & Angga",
   },
   tante: {
     name: "Tante",
     greeting:
-      "Sending you our warmest wishes and love this Christmas. Thank you for always caring for us with such a warm heart. May your days be filled with peace, good health, and endless blessings.",
+      "Merry Christmas, Tante! 🎄 Semoga Natal tahun ini dipenuhi dengan kebahagiaan, kedamaian, dan kehangatan. Semoga Tante selalu diberikan kesehatan, umur panjang, kebahagiaan, serta berkat yang melimpah. Wishing you endless happiness, good health, and beautiful moments ahead. Semoga Tuhan selalu menjaga dan menyertai Tante dalam setiap langkah. Merry Christmas & God bless! With love, Adit & Angga ❤️",
     sender: "Aditya & Angga",
   },
 };
